@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes &amp; outcomes · Analog-Digital Mirror in Metaphor</title>
+<meta name="description" content="Back-end notes and outcomes source for Analog-Digital Mirror in Metaphor, Love Labs LCA.">
+<link rel="canonical" href="https://manny536.github.io/researchengineeringreports/paper/notes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Love Labs LCA">
+<meta property="og:title" content="Notes &amp; outcomes · Analog-Digital Mirror in Metaphor">
+<meta property="og:description" content="Dated, append-only notes and outcomes for Analog-Digital Mirror in Metaphor.">
+<meta property="og:url" content="https://manny536.github.io/researchengineeringreports/paper/notes/">
+<link rel="alternate" type="application/json" href="notes.json" title="Machine-readable notes">
+<style>
+:root{--bg:#0d1420;--ink:#eef6ff;--muted:#a9b8cd;--gold:#ffd166;--cyan:#67e8f9;--line:rgba(148,163,184,.25)}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(135deg,#070910,#0d1420 55%,#070910);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:820px;margin:0 auto;padding:48px 22px 40px}
+.kicker{font:600 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:14px 0 8px}
+.intro{color:var(--ink)} .small{color:var(--muted);font:14px/1.6 system-ui,sans-serif}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 8px;font-family:system-ui,sans-serif}
+.btn{display:inline-block;padding:10px 18px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink)}
+.entry{border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:22px 0;background:rgba(15,23,42,.55)}
+.ehead{font:600 13px/1 system-ui,sans-serif;color:var(--muted);display:flex;gap:10px;align-items:center}
+.entry h2{font-size:22px;margin:10px 0 8px} .entry h2 a{color:var(--ink);text-decoration:none}
+.entry p{margin:0 0 10px} .entry ul{margin:0 0 10px;padding-left:22px}
+.entry p.sub{padding-left:12px;border-left:3px solid var(--gold)}
+.src{font:14px/1.6 system-ui,sans-serif;color:var(--muted)} .src span{color:var(--cyan)}
+.lnk{font-family:system-ui,sans-serif;font-size:15px}
+.st{display:inline-block;font:700 11px/1 system-ui,sans-serif;letter-spacing:.08em;padding:4px 8px;border-radius:999px;border:1px solid var(--line);vertical-align:middle}
+.st-observed{color:#6ee7b7;border-color:#6ee7b7} .st-proposed{color:var(--gold);border-color:var(--gold)}
+.st-held{color:#93c5fd;border-color:#93c5fd} .st-open{color:#f0abfc;border-color:#f0abfc} .st-owed{color:#fca5a5;border-color:#fca5a5}
+a{color:var(--cyan)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:var(--muted);font:14px/1.6 system-ui,sans-serif}
+</style>
+</head>
+<body>
+<main>
+<div class="kicker">Love Labs LCA · Research paper · Notes &amp; outcomes</div>
+<h1>Notes &amp; outcomes</h1>
+<p class="small">Analog-Digital Mirror in Metaphor</p>
+<p class="intro">This is our back-end notes and outcomes source for “Analog-Digital Mirror in Metaphor”. We keep it as a real-time external alignment object: dated, append-only entries that show what we observed, what we propose, and what we owe, so a reader or another model can see how we read our own terms. Over time we will pull more from our research data into it, to explain further or to build on a new concept.</p>
+<p class="small">Entries are appended, never rewritten. A later entry records any correction, and earlier entries stay as they were. Machine-readable copy: <a href="notes.json">notes.json</a>.</p>
+<div class="btns"><a class="btn" href="../">Back to the paper</a><a class="btn" href="../paper.pdf">Read the PDF</a></div>
+<article class="entry" id="erasure-zoomed-in">
+<div class="ehead"><time datetime="2026-12-11">2026-12-11</time> <span class="st st-observed">OBSERVED</span></div>
+<h2><a href="#erasure-zoomed-in">Erasure, zoomed in</a></h2>
+<p>Definition, Section 9: “Our term, semantic erasure, is narrower than semantic change. It refers to the subset of change in which a mapping drops a relation that was load-bearing in the source, while keeping the label that implied the relation was still there.”</p>
+<p>Three patterns, Section 9:</p>
+<ul><li>Relation-to-label erasure: ““dependency injection” becomes “singleton,” “jointly trained retrieval” becomes “RAG,” “dynamically directed steps” becomes “agent.” The relation (who decides, what is jointly trained, what is checked) is dropped; the label remains.”</li><li>Scale erasure: “an ordinal ranking becomes a ratio claim (“twice as smart”), a nominal category becomes an ordinal claim (“more agentic”), a single test becomes a general capability.”</li><li>Leak erasure: “the abstraction’s known failure mode — the place where it leaks — is omitted from the definition, so users are surprised when the leak appears.”</li></ul>
+<p>Three checks, Section 9.1: “we define a terminological mapping as erasing when it fails any of three checks.”</p>
+<ul><li>Identity: “does the mapping send the source’s “do-nothing” case to a “do-nothing” case in the target, or does it turn “no decision” into “a decision”?”</li><li>Composition: “does the mapping preserve the way steps compose — if A then B in the source, does the target preserve that order and its failure modes?”</li><li>Relation: “does the mapping send each load-bearing relation in the source to a relation in the target, or does it send it to nothing?”</li></ul>
+<p>The paper adds: “A mapping that passes all three is a faithful mirror. A mapping that fails one is a candidate for erasure.”</p>
+<p>Operational reading: a use is an erasure when it fails at least one of the three checks. The prevalence question is then not whether people use “agent” loosely, but what share of sampled uses fail at least one check.</p>
+<p class="sub"><span class="st st-proposed">PROPOSED</span> The prevalence study (Section 12.3) then measures the share of sampled uses that fail at least one check, broken down by pattern (relation-to-label, scale, leak).</p>
+
+<p class="src"><span>Source seat:</span> Paper v2, Section 9 “Semantic erasure: An ontology of what gets dropped”, Section 9.1 “A formal sketch: Erasure as a non-functorial mapping”, and Section 12.3 “Scope and future work”</p>
+</article>
+<article class="entry" id="prevalence-next-measurement">
+<div class="ehead"><time datetime="2026-12-11">2026-12-11</time> <span class="st st-owed">OWED</span></div>
+<h2><a href="#prevalence-next-measurement">Prevalence is the next measurement</a></h2>
+<p>As written in the paper: “Second, prevalence is the next measurement. We claim that erasure is possible, repeatable, and checkable; whether most uses of “agent” or “RAG” are erasures is what a prevalence study — sampling press releases, docs, and papers and applying the audit — will show, and the audit is designed to make that study replicable.”</p>
+<p class="sub"><span class="st st-proposed">PROPOSED</span> Proposed sharpening, not yet in the paper: “…whether most uses of “agent” or “RAG” are erasures — failing the identity, composition, or relation check — is what a prevalence study will show.”</p>
+<p>The prevalence study itself is owed.</p>
+
+<p class="src"><span>Source seat:</span> Paper v2, Section 12.3 “Scope and future work”</p>
+</article>
+<article class="entry" id="interpretability-pass-pnp">
+<div class="ehead"><time datetime="2026-12-11">2026-12-11</time> <span class="st st-open">OPEN</span></div>
+<h2><a href="#interpretability-pass-pnp">Interpretability pass with P-NP</a></h2>
+<p>Pending. We are running an interpretability pass with P-NP on the paper, and we will add the findings here as a new entry when they are in.</p>
+
+<p class="src"><span>Source seat:</span> Pending: interpretability pass with P-NP on paper v2</p>
+</article>
+<article class="entry" id="revision-record">
+<div class="ehead"><time datetime="2026-12-11">2026-12-11</time> <span class="st st-observed">OBSERVED</span></div>
+<h2><a href="#revision-record">Revision record</a></h2>
+<p>In v2 we move the paper to “we” voice, so references such as “the paper” and “the author” read as “we” and “our” where they refer to us.</p>
+<p>We make the disclaimers implicit: the running header “Scholarly Analysis • Not for Promotion” and the front-matter disclaimer paragraph are removed, and scope is delivered through framing.</p>
+<p>We turn the “limits” headings into scope headings: “3.1 Source selection and scope”, “12 Implications, audit protocol, and scope”, and “12.3 Scope and future work”.</p>
+<p class="lnk"><a href="v2-changes.md">v2-changes.md: every changed passage, before and after</a></p>
+<p class="src"><span>Source seat:</span> v2-changes.md (linked below); paper-v1.pdf and paper-v2.pdf</p>
+</article>
+<footer>
+<div>Love Labs LCA · <a href="mailto:manuel.coleman@lovelabslca.com">manuel.coleman@lovelabslca.com</a></div>
+<div><a href="https://lovelabslca.com">lovelabslca.com</a> · <a href="https://peaice.org">peaice.org</a> · <a href="../">Paper landing page</a></div>
+</footer>
+</main>
+</body>
+</html>
