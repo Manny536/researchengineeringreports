@@ -1,0 +1,128 @@
+{
+  "object": "Love Labs LCA notes & outcomes source",
+  "paper": "Analog-Digital Mirror in Metaphor",
+  "url": "https://manny536.github.io/researchengineeringreports/paper/notes/",
+  "landing_url": "https://manny536.github.io/researchengineeringreports/paper/",
+  "purpose": "This is our back-end notes and outcomes source for “Analog-Digital Mirror in Metaphor”. We keep it as a real-time external alignment object: dated, append-only entries that show what we observed, what we propose, and what we owe, so a reader or another model can see how we read our own terms. Over time we will pull more from our research data into it, to explain further or to build on a new concept.",
+  "append_only": true,
+  "statuses": [
+    "OBSERVED",
+    "PROPOSED",
+    "HELD",
+    "OPEN",
+    "OWED"
+  ],
+  "entry_count": 4,
+  "entries": [
+    {
+      "id": "erasure-zoomed-in",
+      "date": "2026-12-11",
+      "title": "Erasure, zoomed in",
+      "status": "OBSERVED",
+      "source": "Paper v2, Section 9 “Semantic erasure: An ontology of what gets dropped”, Section 9.1 “A formal sketch: Erasure as a non-functorial mapping”, and Section 12.3 “Scope and future work”",
+      "body": [
+        "Definition, Section 9: “Our term, semantic erasure, is narrower than semantic change. It refers to the subset of change in which a mapping drops a relation that was load-bearing in the source, while keeping the label that implied the relation was still there.”",
+        "Three patterns, Section 9:",
+        {
+          "list": [
+            "Relation-to-label erasure: ““dependency injection” becomes “singleton,” “jointly trained retrieval” becomes “RAG,” “dynamically directed steps” becomes “agent.” The relation (who decides, what is jointly trained, what is checked) is dropped; the label remains.”",
+            "Scale erasure: “an ordinal ranking becomes a ratio claim (“twice as smart”), a nominal category becomes an ordinal claim (“more agentic”), a single test becomes a general capability.”",
+            "Leak erasure: “the abstraction’s known failure mode — the place where it leaks — is omitted from the definition, so users are surprised when the leak appears.”"
+          ]
+        },
+        "Three checks, Section 9.1: “we define a terminological mapping as erasing when it fails any of three checks.”",
+        {
+          "list": [
+            "Identity: “does the mapping send the source’s “do-nothing” case to a “do-nothing” case in the target, or does it turn “no decision” into “a decision”?”",
+            "Composition: “does the mapping preserve the way steps compose — if A then B in the source, does the target preserve that order and its failure modes?”",
+            "Relation: “does the mapping send each load-bearing relation in the source to a relation in the target, or does it send it to nothing?”"
+          ]
+        },
+        "The paper adds: “A mapping that passes all three is a faithful mirror. A mapping that fails one is a candidate for erasure.”",
+        "Operational reading: a use is an erasure when it fails at least one of the three checks. The prevalence question is then not whether people use “agent” loosely, but what share of sampled uses fail at least one check.",
+        {
+          "status": "PROPOSED",
+          "text": "The prevalence study (Section 12.3) then measures the share of sampled uses that fail at least one check, broken down by pattern (relation-to-label, scale, leak)."
+        }
+      ],
+      "body_text": [
+        "Definition, Section 9: “Our term, semantic erasure, is narrower than semantic change. It refers to the subset of change in which a mapping drops a relation that was load-bearing in the source, while keeping the label that implied the relation was still there.”",
+        "Three patterns, Section 9:",
+        "- Relation-to-label erasure: ““dependency injection” becomes “singleton,” “jointly trained retrieval” becomes “RAG,” “dynamically directed steps” becomes “agent.” The relation (who decides, what is jointly trained, what is checked) is dropped; the label remains.”",
+        "- Scale erasure: “an ordinal ranking becomes a ratio claim (“twice as smart”), a nominal category becomes an ordinal claim (“more agentic”), a single test becomes a general capability.”",
+        "- Leak erasure: “the abstraction’s known failure mode — the place where it leaks — is omitted from the definition, so users are surprised when the leak appears.”",
+        "Three checks, Section 9.1: “we define a terminological mapping as erasing when it fails any of three checks.”",
+        "- Identity: “does the mapping send the source’s “do-nothing” case to a “do-nothing” case in the target, or does it turn “no decision” into “a decision”?”",
+        "- Composition: “does the mapping preserve the way steps compose — if A then B in the source, does the target preserve that order and its failure modes?”",
+        "- Relation: “does the mapping send each load-bearing relation in the source to a relation in the target, or does it send it to nothing?”",
+        "The paper adds: “A mapping that passes all three is a faithful mirror. A mapping that fails one is a candidate for erasure.”",
+        "Operational reading: a use is an erasure when it fails at least one of the three checks. The prevalence question is then not whether people use “agent” loosely, but what share of sampled uses fail at least one check.",
+        "[PROPOSED] The prevalence study (Section 12.3) then measures the share of sampled uses that fail at least one check, broken down by pattern (relation-to-label, scale, leak)."
+      ],
+      "links": [],
+      "anchor": "https://manny536.github.io/researchengineeringreports/paper/notes/#erasure-zoomed-in"
+    },
+    {
+      "id": "prevalence-next-measurement",
+      "date": "2026-12-11",
+      "title": "Prevalence is the next measurement",
+      "status": "OWED",
+      "source": "Paper v2, Section 12.3 “Scope and future work”",
+      "body": [
+        "As written in the paper: “Second, prevalence is the next measurement. We claim that erasure is possible, repeatable, and checkable; whether most uses of “agent” or “RAG” are erasures is what a prevalence study — sampling press releases, docs, and papers and applying the audit — will show, and the audit is designed to make that study replicable.”",
+        {
+          "status": "PROPOSED",
+          "text": "Proposed sharpening, not yet in the paper: “…whether most uses of “agent” or “RAG” are erasures — failing the identity, composition, or relation check — is what a prevalence study will show.”"
+        },
+        "The prevalence study itself is owed."
+      ],
+      "body_text": [
+        "As written in the paper: “Second, prevalence is the next measurement. We claim that erasure is possible, repeatable, and checkable; whether most uses of “agent” or “RAG” are erasures is what a prevalence study — sampling press releases, docs, and papers and applying the audit — will show, and the audit is designed to make that study replicable.”",
+        "[PROPOSED] Proposed sharpening, not yet in the paper: “…whether most uses of “agent” or “RAG” are erasures — failing the identity, composition, or relation check — is what a prevalence study will show.”",
+        "The prevalence study itself is owed."
+      ],
+      "links": [],
+      "anchor": "https://manny536.github.io/researchengineeringreports/paper/notes/#prevalence-next-measurement"
+    },
+    {
+      "id": "interpretability-pass-pnp",
+      "date": "2026-12-11",
+      "title": "Interpretability pass with P-NP",
+      "status": "OPEN",
+      "source": "Pending: interpretability pass with P-NP on paper v2",
+      "body": [
+        "Pending. We are running an interpretability pass with P-NP on the paper, and we will add the findings here as a new entry when they are in."
+      ],
+      "body_text": [
+        "Pending. We are running an interpretability pass with P-NP on the paper, and we will add the findings here as a new entry when they are in."
+      ],
+      "links": [],
+      "anchor": "https://manny536.github.io/researchengineeringreports/paper/notes/#interpretability-pass-pnp"
+    },
+    {
+      "id": "revision-record",
+      "date": "2026-12-11",
+      "title": "Revision record",
+      "status": "OBSERVED",
+      "source": "v2-changes.md (linked below); paper-v1.pdf and paper-v2.pdf",
+      "body": [
+        "In v2 we move the paper to “we” voice, so references such as “the paper” and “the author” read as “we” and “our” where they refer to us.",
+        "We make the disclaimers implicit: the running header “Scholarly Analysis • Not for Promotion” and the front-matter disclaimer paragraph are removed, and scope is delivered through framing.",
+        "We turn the “limits” headings into scope headings: “3.1 Source selection and scope”, “12 Implications, audit protocol, and scope”, and “12.3 Scope and future work”."
+      ],
+      "body_text": [
+        "In v2 we move the paper to “we” voice, so references such as “the paper” and “the author” read as “we” and “our” where they refer to us.",
+        "We make the disclaimers implicit: the running header “Scholarly Analysis • Not for Promotion” and the front-matter disclaimer paragraph are removed, and scope is delivered through framing.",
+        "We turn the “limits” headings into scope headings: “3.1 Source selection and scope”, “12 Implications, audit protocol, and scope”, and “12.3 Scope and future work”."
+      ],
+      "links": [
+        {
+          "label": "v2-changes.md: every changed passage, before and after",
+          "href": "v2-changes.md",
+          "url": "https://manny536.github.io/researchengineeringreports/paper/notes/v2-changes.md"
+        }
+      ],
+      "anchor": "https://manny536.github.io/researchengineeringreports/paper/notes/#revision-record"
+    }
+  ]
+}

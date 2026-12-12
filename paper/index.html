@@ -48,24 +48,25 @@ a{color:var(--cyan)}
 <h1>Analog-Digital Mirror in Metaphor</h1>
 <p class="sub">Singleton–Cadence, Semantic Erasure, and the Measurement Gap in AI</p>
 <p class="authors">Manuel Coleman</p>
-<p class="meta">Lovelabslca (PeAIce) · December 2026 · 12 pages</p>
+<p class="meta">Love Labs LCA (PeAIce) · December 2026 · 12 pages</p>
 
 <div class="btns">
   <a class="btn primary" href="paper.pdf">Read the PDF</a>
   <a class="btn" href="https://github.com/Manny536/researchengineeringreports">View the repository</a>
+  <a class="btn" href="notes/">Notes &amp; outcomes</a>
 </div>
 <section><h2>Abstract</h2>
-<p>AI now speaks in a rapidly expanding shorthand: agent, RAG, hallucination, slop, alignment, frontier. Each term began as a precise move inside a specific system — a paper, a codebase, a musical practice, a measurement theory — and each has since been stretched to cover far more than it first meant. This paper asks a narrow question: what is lost in that stretch, and can the loss be shown rather than merely asserted?</p>
-<p>The answer is developed through an analog–digital mirror. In signal processing, converting a continuous signal to discrete samples necessarily discards information between samples and rounds amplitudes to the nearest representable level; the loss is not a moral failure, it is a property of the conversion [15][16]. The paper treats terminological compression the same way: metaphor maps a source domain onto a target domain, shorthand maps the metaphor onto a slogan, and a benchmark maps the slogan onto a number. At each step, relations that were explicit in the source can become implicit, then invisible. The paper calls that process semantic erasure.</p>
-<p>To make erasure concrete, the paper pairs two systems that are rarely read together: the singleton pattern in software design and cadence in music theory. A singleton guarantees one instance and one global point of access, but its textbook cost is hidden dependency and global state [6][7]. A cadence guarantees a recognizable arrival that closes a phrase — authentic (V–I), half (ends on V), plagal (IV–I), deceptive (V–vi) — but its cost is that listeners supply the expectation of closure [8][9]. Read as mirrors, each system exposes what the other’s shorthand hides: singleness is not the same as authority, and closure is not the same as truth. The paper then formalizes the mirror with a functor-like requirement — a mapping should preserve relations, not just labels — and with measurement theory: a number is only meaningful if the mapping from the empirical structure to the numerical structure preserves the relations it claims to measure [16][17].</p>
-<p>The contribution is not a new model or a new benchmark. It is a checkable audit: a five-step protocol (source, mapping, erasure, measurement, re-test) that lets a reader ask, for any AI term, what was kept, what was dropped, and what would have to be true for the term’s current use to be justified. The paper closes with limits: the mirror is a diagnostic, not a proof; EEv4 is presented as a proposed lens, not an established science; and no terminological repair can substitute for empirical testing.</p>
+<p>AI now speaks in a rapidly expanding shorthand: agent, RAG, hallucination, slop, alignment, frontier. Each term began as a precise move inside a specific system — a paper, a codebase, a musical practice, a measurement theory — and each has since been stretched to cover far more than it first meant. We ask a narrow question: what is lost in that stretch, and can the loss be shown rather than merely asserted?</p>
+<p>The answer is developed through an analog–digital mirror. In signal processing, converting a continuous signal to discrete samples necessarily discards information between samples and rounds amplitudes to the nearest representable level; the loss is not a moral failure, it is a property of the conversion [15][16]. We treat terminological compression the same way: metaphor maps a source domain onto a target domain, shorthand maps the metaphor onto a slogan, and a benchmark maps the slogan onto a number. At each step, relations that were explicit in the source can become implicit, then invisible. We call that process semantic erasure.</p>
+<p>To make erasure concrete, we pair two systems that are rarely read together: the singleton pattern in software design and cadence in music theory. A singleton guarantees one instance and one global point of access, but its textbook cost is hidden dependency and global state [6][7]. A cadence guarantees a recognizable arrival that closes a phrase — authentic (V–I), half (ends on V), plagal (IV–I), deceptive (V–vi) — but its cost is that listeners supply the expectation of closure [8][9]. Read as mirrors, each system exposes what the other’s shorthand hides: singleness is not the same as authority, and closure is not the same as truth. We then formalize the mirror with a functor-like requirement — a mapping should preserve relations, not just labels — and with measurement theory: a number is only meaningful if the mapping from the empirical structure to the numerical structure preserves the relations it claims to measure [16][17].</p>
+<p>The contribution is not a new model or a new benchmark. It is a checkable audit: a five-step protocol (source, mapping, erasure, measurement, re-test) that lets a reader ask, for any AI term, what was kept, what was dropped, and what would have to be true for the term’s current use to be justified. We use the mirror as a diagnostic and EEv4 as the lens in use for this audit; each finding is meant to be carried into empirical re-testing, because no terminological repair can substitute for empirical testing.</p>
 </section>
 <section><h2>Contents</h2>
 <ol>
 <li>1 Introduction: Why AI words stop meaning what they meant</li>
 <li>2 Layman breakdown: The whole argument in plain language</li>
 <li>3 Method: An analog–digital mirror, not a metaphor contest</li>
-<li class="sub">3.1 Source selection and limits</li>
+<li class="sub">3.1 Source selection and scope</li>
 <li>4 Terminology growth: How AI shorthand expands and thins</li>
 <li class="sub">4.1 Hallucination, confabulation, slop, cream</li>
 <li class="sub">4.2 RAG: From a paper to a posture</li>
@@ -79,11 +80,11 @@ a{color:var(--cyan)}
 <li>9 Semantic erasure: An ontology of what gets dropped</li>
 <li class="sub">9.1 A formal sketch: Erasure as a non-functorial mapping</li>
 <li>10 The measurement gap: When a number stops measuring</li>
-<li>11 The EEv4 lens: A proposed audit, not a discovery</li>
-<li>12 Implications, audit protocol, and limits</li>
+<li>11 The EEv4 lens: The audit we apply</li>
+<li>12 Implications, audit protocol, and scope</li>
 <li class="sub">12.1 The five-step audit</li>
 <li class="sub">12.2 What to do instead of banning words</li>
-<li class="sub">12.3 Limits and future work</li>
+<li class="sub">12.3 Scope and future work</li>
 <li>Conclusion</li>
 <li>References — 30 sources</li>
 <li>Appendix A — Audit worksheet (photocopy this page)</li>
@@ -91,7 +92,7 @@ a{color:var(--cyan)}
 </ol>
 </section>
 <section><h2>Cite this paper</h2>
-<p class="cite-plain">Manuel Coleman. Analog-Digital Mirror in Metaphor. Lovelabslca (PeAIce), December 2026. https://manny536.github.io/researchengineeringreports/paper/</p>
+<p class="cite-plain">Manuel Coleman. Analog-Digital Mirror in Metaphor. Love Labs LCA (PeAIce), December 2026. https://manny536.github.io/researchengineeringreports/paper/</p>
 <pre id="bibtex">@misc{coleman2026,
   title  = {Analog-Digital Mirror in Metaphor},
   author = {Manuel Coleman},
