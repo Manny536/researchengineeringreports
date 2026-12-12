@@ -12,7 +12,7 @@
     "OPEN",
     "OWED"
   ],
-  "entry_count": 4,
+  "entry_count": 5,
   "entries": [
     {
       "id": "erasure-zoomed-in",
@@ -123,6 +123,57 @@
         }
       ],
       "anchor": "https://manny536.github.io/researchengineeringreports/paper/notes/#revision-record"
+    },
+    {
+      "id": "interpretability-pass-pnp-findings",
+      "date": "2026-12-11",
+      "title": "Interpretability pass with P-NP — findings",
+      "status": "OBSERVED",
+      "source": "P-NP interpretability pass file: notes/pnp-interpretability-pass.md (published at notes/pnp-interpretability-pass.md)",
+      "body": [
+        "This entry resolves entry 3, “Interpretability pass with P-NP”, which we marked OPEN while the pass was pending.",
+        "P-NP, the agent that ran the pass, read the paper in full, figures included, and changed nothing in it. The pass records 35 findings: 3 type (a) term used before it is defined, 17 type (b) step cannot be applied without guessing, 15 type (c) claim outruns its check.",
+        "P-NP’s summary: “The paper’s method is sound as a design: a relation list from a quoted source, a check on each relation, a re-test. Its main weakness is that the load-bearing relation list has no derivation rule and the three §9.1 checks have no stated inputs or outcomes.”",
+        {
+          "status": "PROPOSED",
+          "text": "Our proposed revisions, from P-NP’s top fixes:"
+        },
+        {
+          "list": [
+            "(1) Define “load-bearing” and fix the relation list from a quoted source sentence, recording each relation as kept, weakened or dropped.",
+            "(2) Give each §9.1 check an input, a procedure and a pass/fail/N/A outcome. Settle whether “erasing” and “candidate for erasure” are the same verdict, and don’t call a mapping that passes all three checks “faithful”.",
+            "(3) Add one worked audit through Steps 1–5 with Appendix A filled in, and define Step 5 as two classifiers compared on the same labelled cases against a pass criterion set in advance. Drop the “thirty minutes” claim or mark it untimed."
+          ]
+        },
+        "Verdict on “erasure”: “operational in the core and loose in the framing.” Operational in the core: “In §9 (definition and patterns), §9.1 (the agent example), §12.1 and Appendix A, “erasure” means a mapping that drops a load-bearing relation while keeping the label, and one can in principle check it.”",
+        "Where it drifts, by section: “the abstract uses a looser, label-free definition. §2 uses it for a contest between two labels. §6 and §6.1 use it for conflation and invalid inference, with no source-to-use mapping to check. §8 and §10 use it metaphorically (“hand-rolled singleton,” “portrait that ages”). §9 gives a second definition (transferred inferences kept and disanalogies dropped). §12.1 and the Conclusion state results more strongly than one task or one set of cases supports.”",
+        "P-NP’s suggested single rule: ““erasure” only where a source quote, a target quote and a relation-level check outcome are recorded; elsewhere write “loss,” “conflation” or “compression.””",
+        {
+          "status": "PROPOSED",
+          "text": "Proposed softenings of proof-style wording: “It is proof that…” (§9) and “it proves that…” (§12.3)."
+        }
+      ],
+      "body_text": [
+        "This entry resolves entry 3, “Interpretability pass with P-NP”, which we marked OPEN while the pass was pending.",
+        "P-NP, the agent that ran the pass, read the paper in full, figures included, and changed nothing in it. The pass records 35 findings: 3 type (a) term used before it is defined, 17 type (b) step cannot be applied without guessing, 15 type (c) claim outruns its check.",
+        "P-NP’s summary: “The paper’s method is sound as a design: a relation list from a quoted source, a check on each relation, a re-test. Its main weakness is that the load-bearing relation list has no derivation rule and the three §9.1 checks have no stated inputs or outcomes.”",
+        "[PROPOSED] Our proposed revisions, from P-NP’s top fixes:",
+        "- (1) Define “load-bearing” and fix the relation list from a quoted source sentence, recording each relation as kept, weakened or dropped.",
+        "- (2) Give each §9.1 check an input, a procedure and a pass/fail/N/A outcome. Settle whether “erasing” and “candidate for erasure” are the same verdict, and don’t call a mapping that passes all three checks “faithful”.",
+        "- (3) Add one worked audit through Steps 1–5 with Appendix A filled in, and define Step 5 as two classifiers compared on the same labelled cases against a pass criterion set in advance. Drop the “thirty minutes” claim or mark it untimed.",
+        "Verdict on “erasure”: “operational in the core and loose in the framing.” Operational in the core: “In §9 (definition and patterns), §9.1 (the agent example), §12.1 and Appendix A, “erasure” means a mapping that drops a load-bearing relation while keeping the label, and one can in principle check it.”",
+        "Where it drifts, by section: “the abstract uses a looser, label-free definition. §2 uses it for a contest between two labels. §6 and §6.1 use it for conflation and invalid inference, with no source-to-use mapping to check. §8 and §10 use it metaphorically (“hand-rolled singleton,” “portrait that ages”). §9 gives a second definition (transferred inferences kept and disanalogies dropped). §12.1 and the Conclusion state results more strongly than one task or one set of cases supports.”",
+        "P-NP’s suggested single rule: ““erasure” only where a source quote, a target quote and a relation-level check outcome are recorded; elsewhere write “loss,” “conflation” or “compression.””",
+        "[PROPOSED] Proposed softenings of proof-style wording: “It is proof that…” (§9) and “it proves that…” (§12.3)."
+      ],
+      "links": [
+        {
+          "label": "Full interpretability pass by P-NP (pnp-interpretability-pass.md)",
+          "href": "pnp-interpretability-pass.md",
+          "url": "https://manny536.github.io/researchengineeringreports/paper/notes/pnp-interpretability-pass.md"
+        }
+      ],
+      "anchor": "https://manny536.github.io/researchengineeringreports/paper/notes/#interpretability-pass-pnp-findings"
     }
   ]
 }
