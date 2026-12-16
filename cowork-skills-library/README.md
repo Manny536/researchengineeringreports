@@ -43,6 +43,7 @@ See **[CATALOG.md](./CATALOG.md)** for every skill, triggers, and routing.
 | [kakeya-chain](./skills/kakeya-chain/) | Run KakeyaLogic L²_C coherence chain stages |
 | [evidence-receipt](./skills/evidence-receipt/) | Structured evidence receipt for audits |
 | [shareable-guard](./skills/shareable-guard/) | Workplace-plain shareable language pass |
+| [analog-digital-mirror](./skills/analog-digital-mirror/) | Five-step semantic-erasure audit; separate from IBR |
 
 ### Accuracy pack (from `agreeya-skills/`)
 

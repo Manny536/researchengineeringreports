@@ -13,6 +13,7 @@
 | **rag-grounding** | "ground this", "retrieve evidence", "cite sources" | Inventing facts without retrieval access |
 | **review-council** | "review this", "convene council", "stress-test" | Computing numbers (pymath) or single-figure audit (pycheck) |
 | **kakeya-chain** | "coherence chain", "Prosody^", "run L2C scale stages" | Simple arithmetic without chain context |
+| **analog-digital-mirror** | "semantic erasure", "terminology breakdown", "analog-digital mirror" | Bostrom singleton, instrumentalized benevolence, or the antecedent cadence hypothesis |
 
 ## Accuracy / numeric
 

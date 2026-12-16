@@ -112,7 +112,9 @@ After Pages is enabled, point the desired `peaice.org` route or subdomain at the
 
 **→ [cowork-skills-library/](./cowork-skills-library/)** · designation `PEAICE-RER-COWORK-SKILLS-LIBRARY-001`
 
-Full Microsoft Copilot Cowork library: routing, RAG grounding, productivity drafts, claim ledger, Kakeya chain, evidence receipts, plus the accuracy pack (pymath / pystats / pycheck / review-council).
+Full Microsoft Copilot Cowork library: routing, RAG grounding, productivity drafts, claim ledger, Kakeya chain, evidence receipts, the analog-digital mirror audit, plus the accuracy pack (pymath / pystats / pycheck / review-council).
+
+Cross pins for that audit: [excellence-engine-v4 lens](https://github.com/Manny536/excellence-engine-v4/blob/main/outcomes/analog-digital-mirror.md) · [Grok receipt](https://github.com/Manny536/grok-terminal/blob/main/PEAICE-GROK-ADM.md).
 
 ```bash
 ./cowork-skills-library/scripts/drop-library-to-cowork.sh
