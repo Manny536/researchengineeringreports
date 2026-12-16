@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analog-Digital Mirror in Metaphor</title>
+<meta name="description" content="AI now speaks in a rapidly expanding shorthand: agent, RAG, hallucination, slop, alignment, frontier.">
+<meta name="author" content="Manuel Coleman">
+<link rel="canonical" href="https://manny536.github.io/researchengineeringreports/paper/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Love Labs LCA">
+<meta property="og:title" content="Analog-Digital Mirror in Metaphor">
+<meta property="og:description" content="AI now speaks in a rapidly expanding shorthand: agent, RAG, hallucination, slop, alignment, frontier.">
+<meta property="og:image" content="https://manny536.github.io/researchengineeringreports/paper/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://manny536.github.io/researchengineeringreports/paper/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Analog-Digital Mirror in Metaphor">
+<meta name="twitter:description" content="AI now speaks in a rapidly expanding shorthand: agent, RAG, hallucination, slop, alignment, frontier.">
+<meta name="twitter:image" content="https://manny536.github.io/researchengineeringreports/paper/og-image.png">
+<meta name="citation_title" content="Analog-Digital Mirror in Metaphor">
+<meta name="citation_author" content="Manuel Coleman">
+<meta name="citation_pdf_url" content="https://manny536.github.io/researchengineeringreports/paper/paper.pdf">
+<style>
+:root{--bg:#0d1420;--ink:#eef6ff;--muted:#a9b8cd;--gold:#ffd166;--cyan:#67e8f9;--line:rgba(148,163,184,.25)}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(135deg,#070910,#0d1420 55%,#070910);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:820px;margin:0 auto;padding:56px 22px 40px}
+.kicker{font:600 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:14px 0 8px}
+.sub{color:var(--muted);font-size:20px;margin:0 0 10px}
+.authors{font-size:20px;margin:18px 0 2px} .meta,.byline{color:var(--muted);margin:2px 0;font-size:15px;font-family:system-ui,sans-serif}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 8px;font-family:system-ui,sans-serif}
+.btn{display:inline-block;padding:13px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink)}
+.btn.primary{background:var(--gold);color:#111827;border-color:var(--gold)}
+h2{font:600 14px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin:40px 0 12px}
+section p{margin:0 0 14px} ol{padding-left:22px;color:var(--muted);list-style:none} ol li{margin:2px 0} ol li.sub{padding-left:22px;font-size:15px}
+pre{background:rgba(15,23,42,.8);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;font:13.5px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;color:var(--ink)}
+.cite-plain{font-size:15px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:18px;color:var(--muted);font:14px/1.6 system-ui,sans-serif}
+a{color:var(--cyan)}
+</style>
+</head>
+<body>
+<main>
+<div class="kicker">Love Labs LCA · Research paper</div>
+<h1>Analog-Digital Mirror in Metaphor</h1>
+<p class="sub">Singleton–Cadence, Semantic Erasure, and the Measurement Gap in AI</p>
+<p class="authors">Manuel Coleman</p>
+<p class="meta">Love Labs LCA (PeAIce) · December 2026 · 12 pages</p>
+
+<div class="btns">
+  <a class="btn primary" href="paper.pdf">Read the PDF</a>
+  <a class="btn" href="https://github.com/Manny536/researchengineeringreports">View the repository</a>
+  <a class="btn" href="notes/">Notes &amp; outcomes</a>
+</div>
+<section><h2>Abstract</h2>
+<p>AI now speaks in a rapidly expanding shorthand: agent, RAG, hallucination, slop, alignment, frontier. Each term began as a precise move inside a specific system — a paper, a codebase, a musical practice, a measurement theory — and each has since been stretched to cover far more than it first meant. We ask a narrow question: what is lost in that stretch, and can the loss be shown rather than merely asserted?</p>
+<p>The answer is developed through an analog–digital mirror. In signal processing, converting a continuous signal to discrete samples necessarily discards information between samples and rounds amplitudes to the nearest representable level; the loss is not a moral failure, it is a property of the conversion [15][16]. We treat terminological compression the same way: metaphor maps a source domain onto a target domain, shorthand maps the metaphor onto a slogan, and a benchmark maps the slogan onto a number. At each step, relations that were explicit in the source can become implicit, then invisible. We call that process semantic erasure.</p>
+<p>To make erasure concrete, we pair two systems that are rarely read together: the singleton pattern in software design and cadence in music theory. A singleton guarantees one instance and one global point of access, but its textbook cost is hidden dependency and global state [6][7]. A cadence guarantees a recognizable arrival that closes a phrase — authentic (V–I), half (ends on V), plagal (IV–I), deceptive (V–vi) — but its cost is that listeners supply the expectation of closure [8][9]. Read as mirrors, each system exposes what the other’s shorthand hides: singleness is not the same as authority, and closure is not the same as truth. We then formalize the mirror with a functor-like requirement — a mapping should preserve relations, not just labels — and with measurement theory: a number is only meaningful if the mapping from the empirical structure to the numerical structure preserves the relations it claims to measure [16][17].</p>
+<p>The contribution is not a new model or a new benchmark. It is a checkable audit: a five-step protocol (source, mapping, erasure, measurement, re-test) that lets a reader ask, for any AI term, what was kept, what was dropped, and what would have to be true for the term’s current use to be justified. We use the mirror as a diagnostic and EEv4 as the lens in use for this audit; each finding is meant to be carried into empirical re-testing, because no terminological repair can substitute for empirical testing.</p>
+</section>
+<section><h2>Contents</h2>
+<ol>
+<li>1 Introduction: Why AI words stop meaning what they meant</li>
+<li>2 Layman breakdown: The whole argument in plain language</li>
+<li>3 Method: An analog–digital mirror, not a metaphor contest</li>
+<li class="sub">3.1 Source selection and scope</li>
+<li>4 Terminology growth: How AI shorthand expands and thins</li>
+<li class="sub">4.1 Hallucination, confabulation, slop, cream</li>
+<li class="sub">4.2 RAG: From a paper to a posture</li>
+<li class="sub">4.3 Agent versus workflow: Who decides the steps?</li>
+<li>5 Leaky abstraction: Why every useful simplification leaks</li>
+<li>6 Singleton: One instance, many hidden relations</li>
+<li class="sub">6.1 What singleton erasure looks like in AI talk</li>
+<li>7 Cadence: Closure is a relation, not a label</li>
+<li>8 The singleton–cadence mirror</li>
+<li class="sub">8.1 A worked example: “Our system has one agent”</li>
+<li>9 Semantic erasure: An ontology of what gets dropped</li>
+<li class="sub">9.1 A formal sketch: Erasure as a non-functorial mapping</li>
+<li>10 The measurement gap: When a number stops measuring</li>
+<li>11 The EEv4 lens: The audit we apply</li>
+<li>12 Implications, audit protocol, and scope</li>
+<li class="sub">12.1 The five-step audit</li>
+<li class="sub">12.2 What to do instead of banning words</li>
+<li class="sub">12.3 Scope and future work</li>
+<li>Conclusion</li>
+<li>References — 30 sources</li>
+<li>Appendix A — Audit worksheet (photocopy this page)</li>
+<li>Appendix B — Note on authorship and affiliation</li>
+</ol>
+</section>
+<section><h2>Cite this paper</h2>
+<p class="cite-plain">Manuel Coleman. Analog-Digital Mirror in Metaphor. Love Labs LCA (PeAIce), December 2026. https://manny536.github.io/researchengineeringreports/paper/</p>
+<pre id="bibtex">@misc{coleman2026,
+  title  = {Analog-Digital Mirror in Metaphor},
+  author = {Manuel Coleman},
+  year   = {2026},
+  url    = {https://manny536.github.io/researchengineeringreports/paper/}
+}</pre>
+</section>
+<footer>
+<div>Love Labs LCA · <a href="mailto:manuel.coleman@lovelabslca.com">manuel.coleman@lovelabslca.com</a></div>
+<div><a href="https://lovelabslca.com">lovelabslca.com</a> · <a href="https://peaice.org">peaice.org</a> · <a href="https://github.com/Manny536/researchengineeringreports">Source repository</a></div>
+</footer>
+</main>
+</body>
+</html>
