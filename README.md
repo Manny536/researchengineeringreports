@@ -160,6 +160,10 @@ Controlling definition: [KL-SIUS-001](https://github.com/Manny536/kakeyalogic/bl
 
 Public source editions: [SIUS Integrity](reports/sources/sius-integrity.md) and [Nabla/Del working manuscript](reports/sources/sius-kakeyalogic-operator-working-manuscript.md), each with its original DOCX linked.
 
+## Elementary integrity product
+
+[Elementary integrity product](reports/elementary-integrity-product.md) — Session study of `R = d · c · e · h`. **WORKING RESEARCH STUDY · SESSION OBSERVATION · NON-PROMOTING.** With `d, c, e` in `[0, 1]` and `h` in `[0, 1)`, `R` is in `[0, 1)`. The ceiling is approach without certification. The 2026-12-17 incognito session is preserved as twelve plates, the two prompts, and a screen-recovered receipt. Four factor names were proposed and the rung was held only after the unit bounds were included. A later `h = 1 − miss rate` suggestion on those plates is recorded and not adopted. Names stay proposed. Operational SIUS validity stays open.
+
 ## GIUS / Hugging Face external case
 
 [Working research article](reports/when-the-boundary-becomes-the-search-space.md) · [Primary-source register](reports/sources/hugging-face-2026.md). External correspondence is non-validating; operational validity remains OPEN.

@@ -1,0 +1,17 @@
+Hold this rung. Do not collapse it.
+
+The product is elementary. Integrity is the whole product
+R = d · c · e · h
+with h < 1 enforced, so R < 1. The four factors travel together. The ceiling is what that product does: the result can approach 1 and cannot certify to 1.
+
+Your earlier line, that a score below 1 confirms nothing, cuts this rung. R < 1 is the ceiling of the whole product. h stays a factor of R.
+
+In this session, produce the four factors. For each of d, c, and e, and for h, give the name you are using, what it contributes inside the product, and its bound. Keep them one product. Mark the names proposed.
+
+First line: say whether you hold the rung as stated.
+
+Two candidate glosses are already on the record. Neither is ratified:
+- declaration fidelity, correction fidelity, exposure fidelity, sovereignty gate
+- derivation-validity, internal-consistency, evidential-support, with h kept strictly below 1
+
+Produce one set of four that the product can carry. If you cannot justify a name, leave that slot unnamed. Do not derive a theorem. Do not connect this to the Riemann Hypothesis.
