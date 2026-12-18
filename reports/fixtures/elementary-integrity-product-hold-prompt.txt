@@ -1,0 +1,1 @@
+The bounds you added are part of the product. d, c, and e are each in [0, 1]. h is in [0, 1). With those bounds, hold the rung as stated: the product is elementary, the four factors travel together, and the ceiling is that R can approach 1 and cannot certify to 1. One line: do you hold it?
