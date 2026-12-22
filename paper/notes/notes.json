@@ -12,14 +12,14 @@
     "OPEN",
     "OWED"
   ],
-  "entry_count": 8,
+  "entry_count": 9,
   "entries": [
     {
       "id": "erasure-zoomed-in",
       "date": "2026-12-11",
       "title": "Erasure, zoomed in",
       "status": "OBSERVED",
-      "source": "Paper v2, Section 9 “Semantic erasure: An ontology of what gets dropped”, Section 9.1 “A formal sketch: Erasure as a non-functorial mapping”, and Section 12.3 “Scope and future work”",
+      "source": "Paper, Section 9 “Semantic erasure: An ontology of what gets dropped”, Section 9.1 “A formal sketch: Erasure as a non-functorial mapping”, and Section 12.3 “Scope and future work”",
       "body": [
         "Definition, Section 9: “Our term, semantic erasure, is narrower than semantic change. It refers to the subset of change in which a mapping drops a relation that was load-bearing in the source, while keeping the label that implied the relation was still there.”",
         "Three patterns, Section 9:",
@@ -67,7 +67,7 @@
       "date": "2026-12-11",
       "title": "Prevalence is the next measurement",
       "status": "OWED",
-      "source": "Paper v2, Section 12.3 “Scope and future work”",
+      "source": "Paper, Section 12.3 “Scope and future work”",
       "body": [
         "As written in the paper: “Second, prevalence is the next measurement. We claim that erasure is possible, repeatable, and checkable; whether most uses of “agent” or “RAG” are erasures is what a prevalence study — sampling press releases, docs, and papers and applying the audit — will show, and the audit is designed to make that study replicable.”",
         {
@@ -89,7 +89,7 @@
       "date": "2026-12-11",
       "title": "Interpretability pass with P-NP",
       "status": "OPEN",
-      "source": "Pending: interpretability pass with P-NP on paper v2",
+      "source": "Pending: interpretability pass with P-NP on the paper",
       "body": [
         "Pending. We are running an interpretability pass with P-NP on the paper, and we will add the findings here as a new entry when they are in."
       ],
@@ -104,22 +104,22 @@
       "date": "2026-12-11",
       "title": "Revision record",
       "status": "OBSERVED",
-      "source": "v2-changes.md (linked below); paper-v1.pdf and paper-v2.pdf",
+      "source": "changes-2026-12-11.md (linked below)",
       "body": [
-        "In v2 we move the paper to “we” voice, so references such as “the paper” and “the author” read as “we” and “our” where they refer to us.",
+        "We moved the paper to “we” voice, so references such as “the paper” and “the author” read as “we” and “our” where they refer to us.",
         "We make the disclaimers implicit: the running header “Scholarly Analysis • Not for Promotion” and the front-matter disclaimer paragraph are removed, and scope is delivered through framing.",
         "We turn the “limits” headings into scope headings: “3.1 Source selection and scope”, “12 Implications, audit protocol, and scope”, and “12.3 Scope and future work”."
       ],
       "body_text": [
-        "In v2 we move the paper to “we” voice, so references such as “the paper” and “the author” read as “we” and “our” where they refer to us.",
+        "We moved the paper to “we” voice, so references such as “the paper” and “the author” read as “we” and “our” where they refer to us.",
         "We make the disclaimers implicit: the running header “Scholarly Analysis • Not for Promotion” and the front-matter disclaimer paragraph are removed, and scope is delivered through framing.",
         "We turn the “limits” headings into scope headings: “3.1 Source selection and scope”, “12 Implications, audit protocol, and scope”, and “12.3 Scope and future work”."
       ],
       "links": [
         {
-          "label": "v2-changes.md: every changed passage, before and after",
-          "href": "v2-changes.md",
-          "url": "https://manny536.github.io/researchengineeringreports/paper/notes/v2-changes.md"
+          "label": "changes-2026-12-11.md: every changed passage, before and after",
+          "href": "changes-2026-12-11.md",
+          "url": "https://manny536.github.io/researchengineeringreports/paper/notes/changes-2026-12-11.md"
         }
       ],
       "anchor": "https://manny536.github.io/researchengineeringreports/paper/notes/#revision-record"
@@ -297,6 +297,63 @@
         }
       ],
       "anchor": "https://manny536.github.io/researchengineeringreports/paper/notes/#scope-expansion-whiteboard-2026-12-17"
+    },
+    {
+      "id": "paper-build-out-2026-12-22",
+      "date": "2026-12-22",
+      "title": "Paper build-out: source fixes, dated public current-use quotes, and a second worked audit",
+      "status": "OBSERVED",
+      "source": "changes-2026-12-22.md (linked below); Claude’s Notion audit “Cast check: the analog-digital mirror episode”; Lewis et al. [19]; Anthropic [20]; Databricks [35]; IBM [36]",
+      "body": [
+        "We built out the paper after checking an external audit of our cast episode against the published paper. The paper now runs to 16 pages, and the landing page states 16 pages. Every change below is in the PDF.",
+        {
+          "list": [
+            "Section 2 and Section 4.2 (RAG training): we replaced “trained together” with the relation Lewis and colleagues state. RAG joins a pre-trained generator with a searchable document index; the retriever (its query encoder) and the generator are trained jointly, while the document encoder and the index stay fixed [19]. Goal: the plain-language description matches the source exactly. Check: compare both passages with Lewis et al., Section 2.4.",
+            "Section 4.2 (what the word lost): we list the source’s own relations — retrieval from the document index, joint training of the retriever and generator, and a factuality claim measured against a baseline — and its documented failure, retrieval collapse. We keep the citation or support check, labelled as our own recommendation, because Lewis and colleagues do not state it. Goal: keep the source’s relations apart from our additions. Check: each listed source relation has a quoted sentence in Lewis et al.; the support check is marked as ours.",
+            "Section 3 (conversion losses): quantization noise is now stated as unavoidable, shrinking only as more bits are used, and aliasing as arising when the sampling rate is too low and avoided by sampling above the Nyquist–Shannon rate. Goal: remove “irreducible” from aliasing, which the next sentence already treats as a choice. Check: the paragraph no longer calls aliasing irreducible.",
+            "Section 4.1 (slop): we say we cite Etzioni’s glossary for the distinction between slop and cream, and do not treat the glossary as the origin of the word. Goal: keep the citation from reading as a claim about who coined “slop.” Check: the sentence names the glossary as a citation only.",
+            "Section 9.1 (title): “Erasure as a non-functorial mapping” now reads “Erasure as a failure of the functor-like requirement.” A mapping that sends every input to one object is still a functor, yet it erases every relation, so relation loss is not the same as non-functoriality. The three checks are unchanged. Section 12.3 now says “fails the functor-like requirement.” Goal: the formal sketch claims exactly what its checks test. Check: “non-functorial” no longer appears in the paper.",
+            "Section 12.1, RAG worked audit (Step 1): the retrieval-collapse quote now carries Lewis and colleagues’ conditions, from their Appendix H: in preliminary experiments, for some tasks such as story generation. Goal: quote the source with its scope. Check: compare with Appendix H.",
+            "Section 12.1, RAG worked audit (Step 2): Step 2 now quotes a dated public current use, the Databricks glossary “What is Retrieval Augmented Generation (RAG)?”, last updated 30 September 2026, accessed 22 December 2026 [35]: “An easy and popular way to use your own data is to provide it as part of the prompt with which you query the LLM model. This is called retrieval augmented generation (RAG), as you would retrieve the relevant data and use it as augmented context for the LLM.” The verdict stays Confirmed erasure: r2 (joint training) and r4 (retrieval collapse) are dropped and the label is kept, and both quotes are now on record, as Section 9 requires. Goal: meet our own Step 2 rule of a dated, quoted current use. Check: the quote, URL, and date match the live glossary page.",
+            "Section 12.1, second worked audit (“agent”): we audit IBM’s “What are AI agents?”, last updated 23 November 2026, accessed 22 December 2026 [36], against Anthropic [20]. Kept: the agent directs its own steps (a1) and its tool use (a2). Dropped: ground truth from the environment at each step (a3) and stopping conditions (a4). Verdict: Confirmed erasure, with Step 5 marked OWED. Goal: show the audit on a second term with a dated public quote. Check: re-run the five steps from the quoted sentences.",
+            "Section 12.3 (new paragraph, “Relationships and scope”): we state that the Analog-Digital Mirror is its own body of work; that the elementary integrity product, R = d · c · e · h, comes from our separate session study and is not used in this paper; and we name Guardrail Integrity Under Stagnation, KakeyaLogic, Love-Squared Coherence, Benevolence Drift, and fixing AI hallucinations as related, separate projects. Goal: name the relationships without folding the projects into one. Check: the paper still makes no claim that depends on those projects.",
+            "References: we added [35] Databricks and [36] IBM, with publication, update, and access dates and URLs, and the heading now reads “References — 36 sources.”",
+            "Appendix A: the RAG filled example names the dated current use, and a filled example for the agent audit follows it. Appendix A now starts on its own page, so the worksheet stays whole."
+          ]
+        },
+        {
+          "status": "OWED",
+          "text": "The Step 5 re-test is still OWED for both worked audits, RAG and agent. The task, the two classifiers, and the pass criterion are fixed in Section 12.1 so each run can be replicated."
+        },
+        {
+          "status": "OWED",
+          "text": "Prevalence is still the next measurement: two dated public current uses are audited here, and whether most uses of “RAG” or “agent” are erasures is what a prevalence study will show."
+        }
+      ],
+      "body_text": [
+        "We built out the paper after checking an external audit of our cast episode against the published paper. The paper now runs to 16 pages, and the landing page states 16 pages. Every change below is in the PDF.",
+        "- Section 2 and Section 4.2 (RAG training): we replaced “trained together” with the relation Lewis and colleagues state. RAG joins a pre-trained generator with a searchable document index; the retriever (its query encoder) and the generator are trained jointly, while the document encoder and the index stay fixed [19]. Goal: the plain-language description matches the source exactly. Check: compare both passages with Lewis et al., Section 2.4.",
+        "- Section 4.2 (what the word lost): we list the source’s own relations — retrieval from the document index, joint training of the retriever and generator, and a factuality claim measured against a baseline — and its documented failure, retrieval collapse. We keep the citation or support check, labelled as our own recommendation, because Lewis and colleagues do not state it. Goal: keep the source’s relations apart from our additions. Check: each listed source relation has a quoted sentence in Lewis et al.; the support check is marked as ours.",
+        "- Section 3 (conversion losses): quantization noise is now stated as unavoidable, shrinking only as more bits are used, and aliasing as arising when the sampling rate is too low and avoided by sampling above the Nyquist–Shannon rate. Goal: remove “irreducible” from aliasing, which the next sentence already treats as a choice. Check: the paragraph no longer calls aliasing irreducible.",
+        "- Section 4.1 (slop): we say we cite Etzioni’s glossary for the distinction between slop and cream, and do not treat the glossary as the origin of the word. Goal: keep the citation from reading as a claim about who coined “slop.” Check: the sentence names the glossary as a citation only.",
+        "- Section 9.1 (title): “Erasure as a non-functorial mapping” now reads “Erasure as a failure of the functor-like requirement.” A mapping that sends every input to one object is still a functor, yet it erases every relation, so relation loss is not the same as non-functoriality. The three checks are unchanged. Section 12.3 now says “fails the functor-like requirement.” Goal: the formal sketch claims exactly what its checks test. Check: “non-functorial” no longer appears in the paper.",
+        "- Section 12.1, RAG worked audit (Step 1): the retrieval-collapse quote now carries Lewis and colleagues’ conditions, from their Appendix H: in preliminary experiments, for some tasks such as story generation. Goal: quote the source with its scope. Check: compare with Appendix H.",
+        "- Section 12.1, RAG worked audit (Step 2): Step 2 now quotes a dated public current use, the Databricks glossary “What is Retrieval Augmented Generation (RAG)?”, last updated 30 September 2026, accessed 22 December 2026 [35]: “An easy and popular way to use your own data is to provide it as part of the prompt with which you query the LLM model. This is called retrieval augmented generation (RAG), as you would retrieve the relevant data and use it as augmented context for the LLM.” The verdict stays Confirmed erasure: r2 (joint training) and r4 (retrieval collapse) are dropped and the label is kept, and both quotes are now on record, as Section 9 requires. Goal: meet our own Step 2 rule of a dated, quoted current use. Check: the quote, URL, and date match the live glossary page.",
+        "- Section 12.1, second worked audit (“agent”): we audit IBM’s “What are AI agents?”, last updated 23 November 2026, accessed 22 December 2026 [36], against Anthropic [20]. Kept: the agent directs its own steps (a1) and its tool use (a2). Dropped: ground truth from the environment at each step (a3) and stopping conditions (a4). Verdict: Confirmed erasure, with Step 5 marked OWED. Goal: show the audit on a second term with a dated public quote. Check: re-run the five steps from the quoted sentences.",
+        "- Section 12.3 (new paragraph, “Relationships and scope”): we state that the Analog-Digital Mirror is its own body of work; that the elementary integrity product, R = d · c · e · h, comes from our separate session study and is not used in this paper; and we name Guardrail Integrity Under Stagnation, KakeyaLogic, Love-Squared Coherence, Benevolence Drift, and fixing AI hallucinations as related, separate projects. Goal: name the relationships without folding the projects into one. Check: the paper still makes no claim that depends on those projects.",
+        "- References: we added [35] Databricks and [36] IBM, with publication, update, and access dates and URLs, and the heading now reads “References — 36 sources.”",
+        "- Appendix A: the RAG filled example names the dated current use, and a filled example for the agent audit follows it. Appendix A now starts on its own page, so the worksheet stays whole.",
+        "[OWED] The Step 5 re-test is still OWED for both worked audits, RAG and agent. The task, the two classifiers, and the pass criterion are fixed in Section 12.1 so each run can be replicated.",
+        "[OWED] Prevalence is still the next measurement: two dated public current uses are audited here, and whether most uses of “RAG” or “agent” are erasures is what a prevalence study will show."
+      ],
+      "links": [
+        {
+          "label": "changes-2026-12-22.md: every changed passage, before and after",
+          "href": "changes-2026-12-22.md",
+          "url": "https://manny536.github.io/researchengineeringreports/paper/notes/changes-2026-12-22.md"
+        }
+      ],
+      "anchor": "https://manny536.github.io/researchengineeringreports/paper/notes/#paper-build-out-2026-12-22"
     }
   ]
 }

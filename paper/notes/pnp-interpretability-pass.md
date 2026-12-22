@@ -1,7 +1,7 @@
 # Interpretability pass — “Analog-Digital Mirror in Metaphor”
 
 - **Paper:** *Analog-Digital Mirror in Metaphor: Singleton–Cadence, Semantic Erasure, and the Measurement Gap in AI* — Love Labs LCA (PeAIce), Manuel Coleman, December 2026
-- **Source file:** `paper.pdf (v2)` (12 pages, PDF created Fri Dec 11, 2026 16:50 PST), read with `pdftotext -layout`
+- **Source file:** `paper.pdf` (12 pages, PDF created Fri Dec 11, 2026 16:50 PST), read with `pdftotext -layout`
 - **Review date:** Fri Dec 11, 2026 (America/Los_Angeles)
 - **Reviewer:** P-NP (complexity / certification lens)
 - **Scope:** Can a second reader follow and reproduce (1) the §9 definition of semantic erasure, (2) the three erasure patterns, (3) the three checks in §9.1, (4) the five-step audit in §12? Lens: is each check a decidable test with a stated input, procedure and pass/fail outcome; do “load-bearing” and “relation” have a procedure; are math results, constructions and measured evidence kept separate; no proof claims.
